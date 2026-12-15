@@ -17,25 +17,25 @@
         <table class="min-w-full bg-white border-collapse table-auto">
         <thead>
             <tr class="bg-gray-200">
-                <th class="px-6 py-3 text-left text-gray-600">Coche</th>
-                <th class="px-6 py-3 text-left text-gray-600">Transmisión</th>
-                <th class="px-6 py-3 text-left text-gray-600">Combustible</th>
-                <th class="px-6 py-3 text-left text-gray-600">Fianza</th>
-                <th class="px-6 py-3 text-left text-gray-600">Precio</th>
-                <th class="px-6 py-3 text-left text-gray-600">¿Disponible?</th>
-                <th class="px-6 py-3 text-left text-gray-600">¿Publicado?</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Coche</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Transmisión</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Combustible</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Fianza</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Precio</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">¿Disponible?</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">¿Publicado?</th>
             </tr>
         </thead>
         <tbody>
             @foreach ($vehicles as $index => $vehicle)
                 <tr class="{{ $index % 2 == 0 ? 'bg-gray-100' : 'bg-white' }}">
-                    <td class="px-6 py-4 text-gray-800">{{ $vehicle->brand }} {{ $vehicle->model }} {{ $vehicle->color }} {{ $vehicle->year }}</td>
-                    <td class="px-6 py-4 text-gray-800">{{ $vehicle->transmission }}</td>
-                    <td class="px-6 py-4 text-gray-800">{{ $vehicle->fuel }}</td>
-                    <td class="px-6 py-4 text-gray-800">{{ $vehicle->fee }} €</td>
-                    <td class="px-6 py-4 text-gray-800">{{ number_format($vehicle->price, 0, ',', '.') }} €</td>
-                    <td class="px-6 py-4 text-gray-800">{{ $vehicle->available }}</td>
-                    <td class="px-6 py-4 text-gray-800">{{ $vehicle->published }}</td>
+                    <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">{{ $vehicle->brand }} {{ $vehicle->model }} {{ $vehicle->color }} {{ $vehicle->year }}</td>
+                    <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">{{ $vehicle->transmission }}</td>
+                    <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">{{ $vehicle->fuel }}</td>
+                    <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">{{ $vehicle->fee }} €</td>
+                    <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">{{ number_format($vehicle->price, 0, ',', '.') }} €</td>
+                    <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">{{ $vehicle->available }}</td>
+                    <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">{{ $vehicle->published }}</td>
 
                 </tr>
             @endforeach

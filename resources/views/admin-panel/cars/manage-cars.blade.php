@@ -17,19 +17,19 @@
         <table class="min-w-full bg-white border-collapse table-auto">
         <thead>
             <tr class="bg-gray-200">
-                <th class="px-6 py-3 text-left text-gray-600">Coche</th>
-                <th class="px-6 py-3 text-left text-gray-600">Transmisión</th>
-                <th class="px-6 py-3 text-left text-gray-600">Combustible</th>
-                <th class="px-6 py-3 text-left text-gray-600">Fianza</th>
-                <th class="px-6 py-3 text-left text-gray-600">Precio</th>
-                <th class="px-6 py-3 text-left text-gray-600">Dispo.</th>
-                <th class="px-6 py-3 text-left text-gray-600">Publi.</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Coche</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Transmisión</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Combustible</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Fianza</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Precio</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Dispo.</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Publi.</th>
             </tr>
         </thead>
         <tbody>
             @foreach ($vehicles as $index => $vehicle)
 
-                <tr class="{{ $index % 2 == 0 ? 'bg-gray-100' : 'bg-white' }} *:px-6 *:py-4 *:text-gray-800 *:hover:bg-[#8b82f6] *:hover:text-white *:transition *:cursor-pointer" onclick="window.location.href=`{{ route('vehicle.edit', ['id' => $vehicle->id]) }}`">
+                <tr class="{{ $index % 2 == 0 ? 'bg-gray-100' : 'bg-white' }} *:px-6 *:py-4 max-sm:*:px-3 max-sm:*:py-3 max-sm:*:text-sm max-sm:*:whitespace-nowrap *:text-gray-800 *:hover:bg-[#8b82f6] *:hover:text-white *:transition *:cursor-pointer" onclick="window.location.href=`{{ route('vehicle.edit', ['id' => $vehicle->id]) }}`">
                 
                     <td>{{ $vehicle->brand }} {{ $vehicle->model }} {{ $vehicle->color }} {{ $vehicle->year }}</td>
                     <td>{{ $vehicle->transmission }}</td>
@@ -38,15 +38,15 @@
                     <td>{{ number_format($vehicle->price, 0, ',', '.') }} €</td>
                     
                     @if($vehicle->available === 1)
-                        <td class="px-6 py-4 text-gray-800">✅</td>
+                        <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">✅</td>
                     @else
-                        <td class="px-6 py-4 text-gray-800">❌</td>
+                        <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">❌</td>
                     @endif
 
                     @if($vehicle->published === 1)
-                        <td class="px-6 py-4 text-gray-800">✅</td>
+                        <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">✅</td>
                     @else
-                        <td class="px-6 py-4 text-gray-800">❌</td>
+                        <td class="max-sm:px-3 max-sm:py-3 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-4 text-gray-800">❌</td>
                     @endif
 
                 </tr>

@@ -17,18 +17,18 @@
         <table class="min-w-full bg-white border-collapse table-auto">
         <thead>
             <tr class="bg-gray-200">
-                <th class="px-6 py-3 text-left text-gray-600">Nº Usuario</th>
-                <th class="px-6 py-3 text-left text-gray-600">Nombre</th>
-                <th class="px-6 py-3 text-left text-gray-600">Email</th>
-                <th class="px-6 py-3 text-left text-gray-600">¿Correo verificado?</th>
-                <th class="px-6 py-3 text-left text-gray-600">Rol</th>
-                <th class="px-6 py-3 text-left text-gray-600">Creado desde</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Nº Usuario</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Nombre</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Email</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">¿Correo verificado?</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Rol</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Creado desde</th>
             </tr>
         </thead>
         <tbody>
             @foreach ($users as $index => $user)
 
-                <tr class="{{ $index % 2 == 0 ? 'bg-gray-100' : 'bg-white' }} *:px-6 *:py-4 *:text-gray-800 *:hover:bg-[#8b82f6] *:hover:text-white *:transition *:cursor-pointer" onclick="window.location.href=`{{ route('user.edit', ['id' => $user->id]) }}`">
+                <tr class="{{ $index % 2 == 0 ? 'bg-gray-100' : 'bg-white' }} *:px-6 *:py-4 max-sm:*:px-3 max-sm:*:py-3 max-sm:*:text-sm max-sm:*:whitespace-nowrap *:text-gray-800 *:hover:bg-[#8b82f6] *:hover:text-white *:transition *:cursor-pointer" onclick="window.location.href=`{{ route('user.edit', ['id' => $user->id]) }}`">
                     
                     <td>#{{ $user->id }}</td>
                     <td>{{ $user->name }}</td>

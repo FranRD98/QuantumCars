@@ -5,8 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ $title }}</title>
-    <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
-    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+    <link rel="icon" href="/favicon.ico?v=4" sizes="any">
+    <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
+    <link rel="manifest" href="/site.webmanifest?v=4">
+    <meta name="theme-color" content="#8b82f6">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 

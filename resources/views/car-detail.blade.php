@@ -49,7 +49,7 @@
         <!-- Selector de fechas y detalles-->
         <div class="flex flex-col p-6 border rounded-xl gap-y-4">
         <div class="flex flex-row items-center gap-x-6">
-        <input type="text" id="date-range" class="w-4/5 p-2 border rounded-lg" placeholder="Selecciona las fechas">
+        <input type="text" id="date-range" class="w-4/5 max-sm:w-full p-2 border rounded-lg" placeholder="Selecciona las fechas">
         <p id="selectedDays"></p>
         </div>
 
@@ -122,7 +122,7 @@
 </script>
 
 
-<section class="flex flex-col items-center px-8 py-16 bg-gray-100">
+<section class="flex flex-col items-center px-8 py-16 max-sm:px-4 max-sm:py-10 max-sm:text-center bg-gray-100">
     <h2 class="mb-4 text-2xl text-gray-800 font-base">¿Necesitas más información?</h2>
     <a href="{{ route('contact') }}" class="mt-6 px-8 py-3 text-white bg-[#8b82f6] hover:text-white rounded-lg transition duration-500 text-lg font-medium inline-block">
         Obtener más información

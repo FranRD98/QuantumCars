@@ -1,6 +1,6 @@
 @include('layouts.header', ['title' => 'Tu reserva | QuantumCars Rent'])
 
-<div class="flex flex-col justify-between px-8 py-6 md:flex-row md:px-24 gap-x-6">
+<div class="flex flex-col justify-between px-8 py-6 md:flex-row md:px-24 gap-x-6 max-sm:px-4 max-md:gap-y-6">
 
 
     <!-- Sección izquierda: Detalles de la reserva -->
@@ -29,7 +29,7 @@
                 <h2 class="text-2xl font-semibold text-gray-800">Tus fechas seleccionadas</h2>
             </div>
 
-            <div class="flex flex-col gap-x-16 md:flex-row">
+            <div class="flex flex-col gap-x-16 max-md:gap-y-3 md:flex-row">
                 <div class="flex flex-col">
                     <h2 class="text-sm text-gray-600">Fecha de inicio</h2>
                     <p class="text-lg font-semibold text-gray-900">{{ $start_date }}</p>
@@ -46,7 +46,7 @@
     </div>
 
     <!-- Sección derecha: Resumen y Confirmación -->
-    <div class="sticky flex flex-col w-full h-full top-24 md:w-2/5 gap-y-6">
+    <div class="md:sticky flex flex-col w-full h-full top-24 md:w-2/5 gap-y-6">
 
         <!-- Resumen de la compra -->
         <div class="flex flex-col p-6 border rounded-xl gap-y-4">

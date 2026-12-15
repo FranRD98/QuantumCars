@@ -6,8 +6,11 @@
         <meta name="csrf-token" content="{{ csrf_token() }}">
 
         <title>{{ config('app.name', 'Laravel') }}</title>
-        <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
-        <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+        <link rel="icon" href="/favicon.ico?v=4" sizes="any">
+        <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
+        <link rel="manifest" href="/site.webmanifest?v=4">
+        <meta name="theme-color" content="#8b82f6">
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">

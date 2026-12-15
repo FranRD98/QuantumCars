@@ -12,19 +12,19 @@
         <table class="min-w-full bg-white border-collapse table-auto">
         <thead>
             <tr class="bg-gray-200">
-                <th class="px-6 py-3 text-left text-gray-600">Nº</th>
-                <th class="px-6 py-3 text-left text-gray-600">Fecha Reserva</th>
-                <th class="px-6 py-3 text-left text-gray-600">Vehículo</th>
-                <th class="px-6 py-3 text-left text-gray-600">Fecha Inicio</th>
-                <th class="px-6 py-3 text-left text-gray-600">Fecha Final</th>
-                <th class="px-6 py-3 text-left text-gray-600">Precio</th>
-                <th class="px-6 py-3 text-left text-gray-600">Estado</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Nº</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Fecha Reserva</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Vehículo</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Fecha Inicio</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Fecha Final</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Precio</th>
+                <th class="max-sm:px-3 max-sm:py-2 max-sm:text-sm max-sm:whitespace-nowrap px-6 py-3 text-left text-gray-600">Estado</th>
             </tr>
         </thead>
         <tbody>
             @foreach ($bookings as $index => $booking)
 
-                <tr class="{{ $index % 2 == 0 ? 'bg-gray-100' : 'bg-white' }} *:px-6 *:py-4 *:text-gray-800 *:hover:bg-[#8b82f6] *:hover:text-white *:transition *:cursor-pointer" onclick="window.location.href=`{{ route('booking.edit', ['id' => $booking->id]) }}`">
+                <tr class="{{ $index % 2 == 0 ? 'bg-gray-100' : 'bg-white' }} *:px-6 *:py-4 max-sm:*:px-3 max-sm:*:py-3 max-sm:*:text-sm max-sm:*:whitespace-nowrap *:text-gray-800 *:hover:bg-[#8b82f6] *:hover:text-white *:transition *:cursor-pointer" onclick="window.location.href=`{{ route('booking.edit', ['id' => $booking->id]) }}`">
                     
                     <td>#{{ $booking->id }}</td>
                     <td>{{ date('d/m/Y h:m', strtotime($booking->created_at)) }}</td>
